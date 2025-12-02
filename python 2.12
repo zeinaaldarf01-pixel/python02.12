@@ -1,17 +1,133 @@
+#task1
 a=True
 b=False
 c=None
 print(a and b)
 print(a or b)
 print(not c)
- 
+ #task2
 is_member = True
 has_coupon = False
 
-print("Discount applies?", is_member or has_coupon)
-
+print("Discount applies?", is_member and has_coupon)
+#task3
 print(5 & 3)
 print(5 | 3)
 print(5 ^ 3)
 print(5 << 1)
 print(5 >> 1)
+#task4
+
+num = 10
+binary = bin(num)
+print(binary)
+print(int(binary, 2))
+#task5
+square = lambda x: x*x
+sum_two = lambda a,b: a+b
+print(square(5))        
+print(sum_two(3, 7))
+#task7
+print(2 + 4 * 6 ** 2 / 3)
+# task 8
+x = 6
+y = 7
+print(x+y, x-y, x*y, x/y, x//y, x%y, x**y)
+# task 9
+weight = 55
+height = 1.68
+bmi = weight / height**2
+print("BMI:", bmi)
+#task 10
+a = 15
+n=a+10
+m=a*3
+d=a/3
+print("n:", n, "m:", m, "d:", d)
+
+# task 11
+a = 5
+b = 9
+c = a + b
+d = a - b
+e = a - b
+print(c, d,e)
+
+# task 12
+x = 15
+y = 4
+print(x//y)
+print(x%y)
+print((x+y)*(x-y))
+
+# task 13
+a,b,c = 4, 8, 12
+avg = (a+b+c)/3
+print(avg)
+
+# task 14
+price_a = 4.99
+price_b = 7.49
+tax = 0.12
+total = (price_a + price_b) * (tax)
+print("Total tax:", total)
+# task 15
+P = 100
+r = 0.02
+t = 2
+A = P * (1+r)**t
+print(A)
+# task 17
+age = int("20")
+print(age + 5)
+# task 18
+print(round(4.456))
+print(round(4.456, 1))
+print(round(4.456, 2))
+# task 19
+print(round(4.67, 1))
+print(round(5.12, 1))
+print(round(3.49, 1))
+# task 20
+score = 78
+if score >= 60:
+print("Pass")
+else:
+print("Fail")
+# task 21
+temp = 12
+if temp < 0:
+ print("Freezing")
+if temp <= 15:
+ print("Cold")
+if temp <= 25:
+ print("Warm")
+else:
+    print("Hot")
+# task 22
+age = 21
+has_id = True
+if age >= 18 and has_id:
+ print("Allowed")
+else:
+ print("Not allowed")
+
+# task 23
+income = 3000
+credit = 700
+if income > 2500 and credit >= 600:
+     print("Eligible")
+     else:
+     print("Credit too low")
+
+# task 24
+username = "zeina"
+password = "1234"
+
+if username == "zeina":
+ if password == "1234":
+  print("Login successful")
+else:
+        print("Wrong password")
+# task 25
+
