@@ -1,0 +1,17 @@
+a=True
+b=False
+c=None
+print(a and b)
+print(a or b)
+print(not c)
+ 
+is_member = True
+has_coupon = False
+
+print("Discount applies?", is_member or has_coupon)
+
+print(5 & 3)
+print(5 | 3)
+print(5 ^ 3)
+print(5 << 1)
+print(5 >> 1)
